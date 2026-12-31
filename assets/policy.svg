@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="328" viewBox="0 0 1120 328" role="img" aria-labelledby="title desc" font-family="Segoe UI, Arial, sans-serif">
+<title id="title">Why the request is on hold</title>
+<desc id="desc">A current observation is available, but the opening valuation is unverified. The request stays blocked.</desc>
+<rect x="0" y="0" width="1120" height="328" rx="18" fill="#0a1625" stroke="none"/>
+<text x="36" y="40" font-size="15" font-weight="700" fill="#56e5ba" letter-spacing="1.7">LOKO GREEN FX</text>
+<line x1="204" y1="25" x2="204" y2="43" stroke="#405977" stroke-width="1" />
+<text x="225" y="40" font-size="15" font-weight="700" fill="#acbfd1" letter-spacing="1.7">POLICY REVIEW</text>
+<text x="1084" y="40" font-size="15" font-weight="600" fill="#acbfd1" text-anchor="end" letter-spacing="1.6">ILLUSTRATION   /   02</text>
+<text x="36" y="91" font-size="34" font-weight="650" fill="#eef7ff" >Why the request is on hold</text>
+<rect x="36" y="125" width="334" height="165" rx="12" fill="#102338" stroke="#294159"/>
+<text x="59" y="161" font-size="20" font-weight="600" fill="#acbfd1" >Current value</text>
+<circle cx="67" cy="211" r="7" fill="#56e5ba"/>
+<text x="88" y="220" font-size="29" font-weight="700" fill="#56e5ba" >Available</text>
+<text x="59" y="264" font-size="18" font-weight="500" fill="#eef7ff" >Observed now</text>
+<rect x="393" y="125" width="334" height="165" rx="12" fill="#102338" stroke="#294159"/>
+<text x="416" y="161" font-size="20" font-weight="600" fill="#acbfd1" >Opening value</text>
+<circle cx="424" cy="211" r="7" fill="#ffcc77"/>
+<text x="445" y="220" font-size="29" font-weight="700" fill="#ffcc77" >Unverified</text>
+<text x="416" y="264" font-size="18" font-weight="500" fill="#eef7ff" >Time boundary missing</text>
+<rect x="750" y="125" width="334" height="165" rx="12" fill="#102338" stroke="#294159"/>
+<text x="773" y="161" font-size="20" font-weight="600" fill="#acbfd1" >New exposure</text>
+<circle cx="781" cy="211" r="7" fill="#ff8e9b"/>
+<text x="802" y="220" font-size="29" font-weight="700" fill="#ff8e9b" >Blocked</text>
+<text x="773" y="264" font-size="18" font-weight="500" fill="#eef7ff" >Review evidence first</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="406" viewBox="0 0 1120 406" role="img" aria-labelledby="title desc" font-family="Segoe UI, Arial, sans-serif">
+<title id="title">Observations and scenarios</title>
+<desc id="desc">Invented samples end at a marked boundary. Two dashed curves show hypothetical paths beyond it.</desc>
+<rect x="0" y="0" width="1120" height="406" rx="18" fill="#0a1625" stroke="none"/>
+<text x="36" y="40" font-size="15" font-weight="700" fill="#56e5ba" letter-spacing="1.7">LOKO GREEN FX</text>
+<line x1="204" y1="25" x2="204" y2="43" stroke="#405977" stroke-width="1" />
+<text x="225" y="40" font-size="15" font-weight="700" fill="#acbfd1" letter-spacing="1.7">MARKET DATA</text>
+<text x="1084" y="40" font-size="15" font-weight="600" fill="#acbfd1" text-anchor="end" letter-spacing="1.6">ILLUSTRATION   /   01</text>
+<text x="36" y="91" font-size="34" font-weight="650" fill="#eef7ff" >Observations and scenarios</text>
+<rect x="36" y="117" width="1048" height="240" rx="10" fill="#102338" stroke="none"/>
+<rect x="742" y="117" width="342" height="240" rx="10" fill="#142a42" stroke="none"/>
+<line x1="56" y1="157" x2="1064" y2="157" stroke="#294159" stroke-width="1" />
+<line x1="56" y1="200" x2="1064" y2="200" stroke="#294159" stroke-width="1" />
+<line x1="56" y1="243" x2="1064" y2="243" stroke="#294159" stroke-width="1" />
+<line x1="56" y1="286" x2="1064" y2="286" stroke="#294159" stroke-width="1" />
+<line x1="56" y1="329" x2="1064" y2="329" stroke="#294159" stroke-width="1" />
+<line x1="74" y1="140" x2="74" y2="340" stroke="#294159" stroke-width="1" stroke-dasharray="3 6"/>
+<line x1="158" y1="140" x2="158" y2="340" stroke="#294159" stroke-width="1" stroke-dasharray="3 6"/>
+<line x1="242" y1="140" x2="242" y2="340" stroke="#294159" stroke-width="1" stroke-dasharray="3 6"/>
+<line x1="326" y1="140" x2="326" y2="340" stroke="#294159" stroke-width="1" stroke-dasharray="3 6"/>
+<line x1="410" y1="140" x2="410" y2="340" stroke="#294159" stroke-width="1" stroke-dasharray="3 6"/>
+<line x1="494" y1="140" x2="494" y2="340" stroke="#294159" stroke-width="1" stroke-dasharray="3 6"/>
+<line x1="578" y1="140" x2="578" y2="340" stroke="#294159" stroke-width="1" stroke-dasharray="3 6"/>
+<line x1="662" y1="140" x2="662" y2="340" stroke="#294159" stroke-width="1" stroke-dasharray="3 6"/>
+<polygon points="70,302 78,291 86,299 94,269 102,260 110,266 118,249 126,255 134,241 142,228 150,242 158,261 166,247 174,263 182,256 190,238 198,216 206,221 214,201 222,192 230,208 238,212 246,226 254,214 262,202 270,188 278,176 286,198 294,206 302,220 310,211 318,235 326,229 334,210 342,201 350,185 358,200 366,193 374,179 382,161 390,168 398,194 406,189 414,177 422,183 430,211 438,217 446,202 454,229 462,222 470,204 478,194 486,209 494,216 502,198 510,175 518,167 526,180 534,193 542,188 550,173 558,192 566,209 574,201 582,213 590,192 598,182 606,187 614,198 622,216 630,202 638,209 646,202 654,187 662,179 670,184 678,198 686,183 694,174 702,185 710,181 718,191 726,204 734,195 742,202 742,337 70,337" fill="#56e5ba" fill-opacity="0.06"/>
+<polyline points="70,302 78,291 86,299 94,269 102,260 110,266 118,249 126,255 134,241 142,228 150,242 158,261 166,247 174,263 182,256 190,238 198,216 206,221 214,201 222,192 230,208 238,212 246,226 254,214 262,202 270,188 278,176 286,198 294,206 302,220 310,211 318,235 326,229 334,210 342,201 350,185 358,200 366,193 374,179 382,161 390,168 398,194 406,189 414,177 422,183 430,211 438,217 446,202 454,229 462,222 470,204 478,194 486,209 494,216 502,198 510,175 518,167 526,180 534,193 542,188 550,173 558,192 566,209 574,201 582,213 590,192 598,182 606,187 614,198 622,216 630,202 638,209 646,202 654,187 662,179 670,184 678,198 686,183 694,174 702,185 710,181 718,191 726,204 734,195 742,202" fill="none" stroke="#56e5ba" stroke-width="3.3" stroke-linejoin="round"/>
+<line x1="742" y1="120" x2="742" y2="354" stroke="#acbfd1" stroke-width="1.6" stroke-dasharray="4 5"/>
+<path d="M742 202 C810 205 843 149 948 155 M742 202 C820 208 895 303 948 300" fill="none" stroke="#7acaff" stroke-width="3.5" stroke-dasharray="8 7"/>
+<circle cx="742" cy="202" r="10" fill="#0a1625"/>
+<circle cx="742" cy="202" r="6" fill="#56e5ba"/>
+<text x="967" y="161" font-size="19" font-weight="650" fill="#7acaff" >Path A</text>
+<text x="967" y="306" font-size="19" font-weight="650" fill="#7acaff" >Path B</text>
+<text x="64" y="152" font-size="18" font-weight="600" fill="#acbfd1" >Synthetic series</text>
+<text x="725" y="330" font-size="18" font-weight="600" fill="#eef7ff" text-anchor="end">Last sample</text>
+<text x="38" y="387" font-size="18" font-weight="600" fill="#56e5ba" >Recorded samples</text>
+<text x="1080" y="387" font-size="18" font-weight="600" fill="#7acaff" text-anchor="end">Hypothetical paths</text>
+</svg>

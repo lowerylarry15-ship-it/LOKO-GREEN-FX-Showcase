@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="296" viewBox="0 0 1120 296" role="img" aria-labelledby="title desc" font-family="Segoe UI, Arial, sans-serif">
+<title id="title">Find a safe next step</title>
+<desc id="desc">Three support paths explain data age, permission status and service interruptions.</desc>
+<rect x="0" y="0" width="1120" height="296" rx="18" fill="#0a1625" stroke="none"/>
+<text x="36" y="40" font-size="15" font-weight="700" fill="#56e5ba" letter-spacing="1.7">LOKO GREEN FX</text>
+<line x1="204" y1="25" x2="204" y2="43" stroke="#405977" stroke-width="1" />
+<text x="225" y="40" font-size="15" font-weight="700" fill="#acbfd1" letter-spacing="1.7">SUPPORT</text>
+<text x="1084" y="40" font-size="15" font-weight="600" fill="#acbfd1" text-anchor="end" letter-spacing="1.6">ILLUSTRATION   /   03</text>
+<text x="36" y="91" font-size="34" font-weight="650" fill="#eef7ff" >Find a safe next step</text>
+<rect x="36" y="121" width="334" height="142" rx="12" fill="#102338" stroke="#294159"/>
+<text x="57" y="153" font-size="15" font-weight="700" fill="#56e5ba" letter-spacing="1.7">01</text>
+<text x="57" y="197" font-size="24" font-weight="650" fill="#eef7ff" >Stale data</text>
+<text x="57" y="236" font-size="19" font-weight="500" fill="#acbfd1" >Check the last valid update</text>
+<rect x="393" y="121" width="334" height="142" rx="12" fill="#102338" stroke="#294159"/>
+<text x="414" y="153" font-size="15" font-weight="700" fill="#ffcc77" letter-spacing="1.7">02</text>
+<text x="414" y="197" font-size="24" font-weight="650" fill="#eef7ff" >Blocked action</text>
+<text x="414" y="236" font-size="19" font-weight="500" fill="#acbfd1" >Read the policy reason</text>
+<rect x="750" y="121" width="334" height="142" rx="12" fill="#102338" stroke="#294159"/>
+<text x="771" y="153" font-size="15" font-weight="700" fill="#7acaff" letter-spacing="1.7">03</text>
+<text x="771" y="197" font-size="24" font-weight="650" fill="#eef7ff" >Lost connection</text>
+<text x="771" y="236" font-size="19" font-weight="500" fill="#acbfd1" >Check service status</text>
+</svg>

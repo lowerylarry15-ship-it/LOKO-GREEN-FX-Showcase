@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="262" viewBox="0 0 1120 262" role="img" aria-labelledby="title desc" font-family="Segoe UI, Arial, sans-serif">
+<title id="title">A complete plan still needs permission</title>
+<desc id="desc">Checklist complete and authorization pending are different states.</desc>
+<rect x="0" y="0" width="1120" height="262" rx="18" fill="#0a1625" stroke="none"/>
+<text x="36" y="40" font-size="15" font-weight="700" fill="#56e5ba" letter-spacing="1.7">LOKO GREEN FX</text>
+<line x1="204" y1="25" x2="204" y2="43" stroke="#405977" stroke-width="1" />
+<text x="225" y="40" font-size="15" font-weight="700" fill="#acbfd1" letter-spacing="1.7">OPERATOR GUIDE</text>
+<text x="1084" y="40" font-size="15" font-weight="600" fill="#acbfd1" text-anchor="end" letter-spacing="1.6">ILLUSTRATION   /   04</text>
+<text x="36" y="91" font-size="34" font-weight="650" fill="#eef7ff" >A complete plan still needs permission</text>
+<rect x="36" y="123" width="512" height="103" rx="12" fill="#102338" stroke="#294159"/>
+<text x="56" y="182" font-size="23" font-weight="600" fill="#eef7ff" >Checklist</text>
+<text x="524" y="182" font-size="23" font-weight="700" fill="#56e5ba" text-anchor="end">Complete</text>
+<rect x="572" y="123" width="512" height="103" rx="12" fill="#102338" stroke="#294159"/>
+<text x="592" y="182" font-size="23" font-weight="600" fill="#eef7ff" >Server permission</text>
+<text x="1060" y="182" font-size="23" font-weight="700" fill="#ffcc77" text-anchor="end">Pending</text>
+</svg>
